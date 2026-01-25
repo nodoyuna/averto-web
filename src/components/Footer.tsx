@@ -20,17 +20,6 @@ const Footer = () => {
             <p className="text-[#6b7280] text-sm mt-3 max-w-md">
               Sistema operativo para originación y administración de crédito. Digitaliza onboarding, aprobación, firma y gestión de cartera.
             </p>
-            <div className="flex items-center gap-2 mt-4">
-              <span className="text-[#9ca3af] text-xs">Con la tecnología de</span>
-              <a
-                href="https://jaak.ai"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[#0f4c75] hover:underline text-xs font-medium transition-colors"
-              >
-                JAAK
-              </a>
-            </div>
           </div>
 
           {/* Product links */}
