@@ -69,13 +69,13 @@ export default function SeguridadPage() {
     <>
       <Header />
       <main className="pt-16">
-        <section className="section-padding gradient-bg">
+        <section className="section-padding bg-white border-b border-[#e2e8f0]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl mx-auto text-center">
-              <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
+              <h1 className="text-4xl md:text-5xl font-bold text-[#1a1a2e] mb-6">
                 Seguridad
               </h1>
-              <p className="text-xl text-white/80 leading-relaxed">
+              <p className="text-xl text-[#374151] leading-relaxed">
                 Averto está diseñado para operación financiera: trazabilidad, acceso controlado y evidencias.
               </p>
             </div>

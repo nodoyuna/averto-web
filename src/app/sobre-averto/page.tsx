@@ -12,10 +12,10 @@ export default function SobreAvertoPage() {
     <>
       <Header />
       <main className="pt-16">
-        <section className="section-padding gradient-bg">
+        <section className="section-padding bg-white border-b border-[#e2e8f0]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl mx-auto text-center">
-              <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
+              <h1 className="text-4xl md:text-5xl font-bold text-[#1a1a2e] mb-6">
                 Sobre Averto
               </h1>
             </div>
