@@ -1,0 +1,63 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="50%" style="stop-color:#16213e"/>
+      <stop offset="100%" style="stop-color:#0f4c75"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
+
+  <!-- Decorative circles -->
+  <circle cx="1100" cy="100" r="200" fill="#3282b8" fill-opacity="0.1"/>
+  <circle cx="100" cy="530" r="150" fill="#bbe1fa" fill-opacity="0.1"/>
+
+  <!-- Logo icon -->
+  <g transform="translate(100, 240)">
+    <path d="M0 16C0 16 40 4 40 4C40 4 80 16 80 16C80 16 80 52 80 52C80 68 40 84 40 84C40 84 0 68 0 68C0 68 0 16 0 16Z" fill="#bbe1fa"/>
+    <path d="M16 28L40 52L64 28" stroke="#0f4c75" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 44L40 68L64 44" stroke="#16213e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Main title -->
+  <text x="200" y="290" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="700" fill="white">
+    Averto
+  </text>
+
+  <!-- Subtitle -->
+  <text x="100" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="32" fill="rgba(255,255,255,0.8)">
+    Sistema operativo para originación
+  </text>
+  <text x="100" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="32" fill="rgba(255,255,255,0.8)">
+    y administración de crédito.
+  </text>
+
+  <!-- Features -->
+  <g transform="translate(100, 490)">
+    <rect x="0" y="0" width="200" height="40" rx="20" fill="rgba(255,255,255,0.1)"/>
+    <text x="100" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="white" text-anchor="middle">
+      Onboarding + KYC
+    </text>
+
+    <rect x="220" y="0" width="200" height="40" rx="20" fill="rgba(255,255,255,0.1)"/>
+    <text x="320" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="white" text-anchor="middle">
+      Aprobación
+    </text>
+
+    <rect x="440" y="0" width="200" height="40" rx="20" fill="rgba(255,255,255,0.1)"/>
+    <text x="540" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="white" text-anchor="middle">
+      Firma electrónica
+    </text>
+
+    <rect x="660" y="0" width="200" height="40" rx="20" fill="rgba(255,255,255,0.1)"/>
+    <text x="760" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="white" text-anchor="middle">
+      Cartera
+    </text>
+  </g>
+
+  <!-- URL -->
+  <text x="100" y="580" font-family="system-ui, -apple-system, sans-serif" font-size="20" fill="rgba(255,255,255,0.5)">
+    averto.solutions
+  </text>
+</svg>

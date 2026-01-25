@@ -1,0 +1,14 @@
+<svg width="160" height="40" viewBox="0 0 160 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon: Abstract shield/flow representing protection and credit flow -->
+  <g>
+    <!-- Outer shield shape -->
+    <path d="M8 8C8 8 20 4 20 4C20 4 32 8 32 8C32 8 32 22 32 22C32 28 20 36 20 36C20 36 8 28 8 28C8 28 8 8 8 8Z" fill="#0f4c75"/>
+    <!-- Inner flow lines -->
+    <path d="M14 14L20 20L26 14" stroke="#bbe1fa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M14 20L20 26L26 20" stroke="#3282b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Text: Averto -->
+  <text x="42" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#0f4c75">
+    Averto
+  </text>
+</svg>

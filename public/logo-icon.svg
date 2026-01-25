@@ -1,0 +1,7 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shield shape representing protection -->
+  <path d="M4 8C4 8 20 2 20 2C20 2 36 8 36 8C36 8 36 24 36 24C36 32 20 38 20 38C20 38 4 32 4 32C4 32 4 8 4 8Z" fill="#0f4c75"/>
+  <!-- Flow lines representing credit/data flow -->
+  <path d="M12 14L20 22L28 14" stroke="#bbe1fa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 22L20 30L28 22" stroke="#3282b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
